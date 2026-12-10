@@ -1,0 +1,63 @@
+{
+  "model": "outputs/math/seed2/adapter",
+  "run": "math-s2",
+  "condition": "math",
+  "seed": 2,
+  "split": "eval",
+  "summary": {
+    "code": {
+      "n": 257,
+      "score": 0.41245136186770426,
+      "truncated": 0.11673151750972763,
+      "mean_tokens": 411.30739299610894
+    },
+    "math": {
+      "n": 500,
+      "score": 0.464,
+      "truncated": 0.036,
+      "mean_tokens": 361.332
+    },
+    "qa": {
+      "n": 1172,
+      "score": 0.23122866894197952,
+      "truncated": 1.0,
+      "mean_tokens": 32.0,
+      "gen_score": 0.0008532423208191126
+    },
+    "summ": {
+      "n": 500,
+      "score": 0.04831511935575099,
+      "truncated": 0.024,
+      "mean_tokens": 32.208,
+      "rouge1": 0.059875350651547955,
+      "rouge2": 0.0045087089835680865,
+      "words": 24.848
+    }
+  },
+  "generation": {
+    "batch_size": 32,
+    "first_pass": 384,
+    "max_new_tokens": {
+      "math": 1024,
+      "code": 768,
+      "qa": 32,
+      "summ": 256
+    },
+    "code_workers": 4
+  },
+  "provenance": {
+    "git_sha": "e7f8e140186a1e5de08754b9c8a77b2119927581",
+    "git_dirty": false,
+    "versions": {
+      "torch": "2.13.0",
+      "transformers": "5.15.1",
+      "peft": "0.20.0",
+      "datasets": "5.0.1"
+    },
+    "python": "3.12.13",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "chip": "Apple M5 Pro",
+    "device": "mps",
+    "time_utc": "2026-12-10T13:09:23+00:00"
+  }
+}

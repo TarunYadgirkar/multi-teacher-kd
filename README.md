@@ -15,18 +15,16 @@ instruct teacher for everything. Both pre-registered comparisons come out negati
 
 | Comparison | dG (97.5% CI) |
 |---|---|
-| task-mapped teachers vs instruct | -6.1 [-8.8, -3.5] |
-| learned (probe-chosen) teachers vs instruct | -2.9 [-5.3, -0.6] |
+| task-mapped teachers vs instruct | -4.7 [-7.1, -2.5] |
+| learned (probe-chosen) teachers vs instruct | -2.9 [-4.9, -1.0] |
 
 G is the macro normalized gain over the untrained student, in points of headroom.
 The loss comes almost entirely from math: the Math teacher scores best on GSM8K
 itself but teaches a tool-call answer style the student copies. Full tables,
 per-category differences and diagnostics are in [REPORT.md](REPORT.md).
 
-**Seeds:** the protocol pre-registered 3 training seeds (`train.seeds: [0, 1, 2]`).
-Results here use 2 seeds (0 and 1); seed 2 was not run for time. CIs are item
-bootstraps pooled over the seeds that ran, and the seed sd column shows run-to-run
-spread.
+**Seeds:** all 3 pre-registered training seeds ran (`train.seeds: [0, 1, 2]`). CIs are item
+bootstraps pooled over the three, and the seed sd column shows run-to-run spread.
 
 ## Conditions
 

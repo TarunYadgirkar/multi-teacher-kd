@@ -1,0 +1,63 @@
+{
+  "model": "outputs/ensemble/seed2/adapter",
+  "run": "ensemble-s2",
+  "condition": "ensemble",
+  "seed": 2,
+  "split": "eval",
+  "summary": {
+    "code": {
+      "n": 257,
+      "score": 0.49416342412451364,
+      "truncated": 0.027237354085603113,
+      "mean_tokens": 77.12451361867704
+    },
+    "math": {
+      "n": 500,
+      "score": 0.49,
+      "truncated": 0.008,
+      "mean_tokens": 297.576
+    },
+    "qa": {
+      "n": 1172,
+      "score": 0.49146757679180886,
+      "truncated": 0.03839590443686007,
+      "mean_tokens": 9.685153583617748,
+      "gen_score": 0.47696245733788395
+    },
+    "summ": {
+      "n": 500,
+      "score": 0.27878853548115085,
+      "truncated": 0.014,
+      "mean_tokens": 46.21,
+      "rouge1": 0.3666580603221274,
+      "rouge2": 0.13302302356186882,
+      "words": 38.638
+    }
+  },
+  "generation": {
+    "batch_size": 32,
+    "first_pass": 384,
+    "max_new_tokens": {
+      "math": 1024,
+      "code": 768,
+      "qa": 32,
+      "summ": 256
+    },
+    "code_workers": 4
+  },
+  "provenance": {
+    "git_sha": "e7f8e140186a1e5de08754b9c8a77b2119927581",
+    "git_dirty": false,
+    "versions": {
+      "torch": "2.13.0",
+      "transformers": "5.15.1",
+      "peft": "0.20.0",
+      "datasets": "5.0.1"
+    },
+    "python": "3.12.13",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "chip": "Apple M5 Pro",
+    "device": "mps",
+    "time_utc": "2026-12-10T14:18:37+00:00"
+  }
+}
